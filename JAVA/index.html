@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>With Love ❤️ | Mr. Vineet Kaundal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #ff4fa3;
+    --light-pink: #ffb6d9;
+    --cyan: #65eaff;
+    --gold: #ffd78a;
+    --white: #fff4fa;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: var(--white);
+    background:
+        radial-gradient(ellipse at 50% 0%, #42204f 0%, transparent 55%),
+        radial-gradient(ellipse at 0% 100%, #172b50 0%, transparent 45%),
+        #080d20;
+    overflow-x: hidden;
+}
+
+/* Background decoration */
+
+body::before,
+body::after {
+    content: "♡";
+    position: fixed;
+    color: rgba(255, 79, 163, 0.07);
+    font-size: 300px;
+    z-index: 0;
+    pointer-events: none;
+}
+
+body::before {
+    top: -100px;
+    left: -70px;
+}
+
+body::after {
+    bottom: -130px;
+    right: -60px;
+}
+
+/* Floating hearts */
+
+.hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.heart {
+    position: absolute;
+    bottom: -60px;
+    color: var(--pink);
+    font-size: 22px;
+    opacity: 0;
+    animation: floatHeart linear infinite;
+    text-shadow: 0 0 15px var(--pink);
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translateY(0) rotate(0deg) scale(.6);
+        opacity: 0;
+    }
+    15% {
+        opacity: .9;
+    }
+    85% {
+        opacity: .7;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg) scale(1.4);
+        opacity: 0;
+    }
+}
+
+/* Main container */
+
+.container {
+    width: min(950px, 92%);
+    margin: auto;
+    padding: 55px 0;
+    position: relative;
+    z-index: 2;
+}
+
+/* Main card */
+
+.main-card {
+    position: relative;
+    padding: 55px 45px;
+    text-align: center;
+    border-radius: 30px;
+    background: rgba(23, 20, 49, .83);
+    border: 1px solid rgba(255, 130, 190, .4);
+    box-shadow:
+        0 0 25px rgba(255, 79, 163, .15),
+        0 0 80px rgba(101, 234, 255, .08),
+        inset 0 0 35px rgba(255, 79, 163, .04);
+    overflow: hidden;
+}
+
+.main-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--pink),
+        var(--cyan),
+        transparent
+    );
+    animation: borderGlow 5s linear infinite;
+}
+
+@keyframes borderGlow {
+    to { left: 100%; }
+}
+
+/* Crown and heading */
+
+.crown {
+    font-size: 42px;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 12px var(--gold));
+    animation: crownGlow 2s infinite alternate;
+}
+
+@keyframes crownGlow {
+    from { transform: translateY(0); }
+    to { transform: translateY(-8px); }
+}
+
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 20px;
+}
+
+/* Teacher name */
+
+.teacher-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 9vw, 95px);
+    font-weight: 400;
+    line-height: 1.35;
+    color: var(--light-pink);
+    background: linear-gradient(
+        90deg,
+        #ff8fbe,
+        #fff0c0,
+        #ff72bd,
+        #8cf4ff
+    );
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: nameGlow 5s linear infinite;
+    filter: drop-shadow(0 0 12px rgba(255, 79, 163, .3));
+}
+
+@keyframes nameGlow {
+    to { background-position: 250% center; }
+}
+
+.teacher-label {
+    color: #e7cce7;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.big-heart {
+    font-size: 48px;
+    margin: 18px 0;
+    animation: heartbeat 1.5s infinite;
+    filter: drop-shadow(0 0 15px #ff4fa3);
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    15% { transform: scale(1.25); }
+    30% { transform: scale(1); }
+    45% { transform: scale(1.15); }
+}
+
+/* Decorative divider */
+
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+    color: var(--pink);
+    font-size: 24px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    width: 100px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--pink));
+}
+
+.divider::after {
+    transform: rotate(180deg);
+}
+
+/* Shayari */
+
+.shayari {
+    position: relative;
+    margin: 25px 0;
+    padding: 35px 25px;
+    border-radius: 22px;
+    background: linear-gradient(
+        145deg,
+        rgba(255, 79, 163, .09),
+        rgba(101, 234, 255, .06)
+    );
+    border: 1px solid rgba(255, 182, 217, .25);
+    box-shadow: 0 0 30px rgba(255, 79, 163, .07);
+}
+
+.shayari h2 {
+    color: var(--gold);
+    font-size: 23px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.shayari p {
+    font-size: 15px;
+    line-height: 2.3;
+    font-weight: 300;
+    color: #f8e9f4;
+}
+
+.shayari .pink {
+    color: #ff83bd;
+    font-weight: 600;
+}
+
+.shayari .blue {
+    color: var(--cyan);
+    font-weight: 600;
+}
+
+.shayari .gold {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.line-heart {
+    display: block;
+    color: var(--pink);
+    font-size: 21px;
+    margin: 8px 0;
+    text-shadow: 0 0 12px var(--pink);
+}
+
+/* Thank you section */
+
+.thank-you {
+    margin-top: 35px;
+    padding: 25px 15px;
+    border-radius: 18px;
+    background: linear-gradient(
+        110deg,
+        rgba(255, 79, 163, .13),
+        rgba(255, 215, 138, .09)
+    );
+    border: 1px solid rgba(255, 215, 138, .25);
+}
+
+.thank-you h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 53px;
+    font-weight: 400;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.thank-you p {
+    font-size: 14px;
+    color: #f5dce9;
+    line-height: 2;
+}
+
+.footer {
+    margin-top: 30px;
+    color: #c5a9c6;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.footer span {
+    color: var(--pink);
+}
+
+/* Responsive */
+
+@media(max-width: 600px) {
+    .container {
+        width: 94%;
+        padding: 25px 0;
+    }
+
+    .main-card {
+        padding: 40px 17px;
+        border-radius: 22px;
+    }
+
+    .subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .teacher-name {
+        font-size: 58px;
+    }
+
+    .shayari {
+        padding: 25px 12px;
+    }
+
+    .shayari h2 {
+        font-size: 19px;
+    }
+
+    .shayari p {
+        font-size: 13px;
+        line-height: 2.2;
+    }
+
+    .thank-you h2 {
+        font-size: 43px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<div class="hearts" id="hearts"></div>
+
+<main class="container">
+
+    <section class="main-card">
+
+        <div class="crown">👑</div>
+
+        <p class="subtitle">
+            ♡ With Love, Gratitude & Respect ♡
+        </p>
+
+        <h1 class="teacher-name">
+            Mr. Vineet Kaundal
+        </h1>
+
+        <p class="teacher-label">
+            Our Respected Teacher & Guide
+        </p>
+
+        <div class="big-heart">❤️</div>
+
+        <div class="divider">♡</div>
+
+        <section class="shayari">
+
+            <h2>🌹 Ek Chhoti Si DevOps Shayari 🌹</h2>
+
+            <p>
+                Linux ki duniya mein jeena sikhaya,
+                <br>
+                <span class="pink">Puppet</span> se har configuration
+                manage karna sikhaya. ❤️
+
+                <span class="line-heart">♡ ♥ ♡</span>
+
+                Docker ke containers mein sapne sajaye,
+                <br>
+                <span class="blue">Kubernetes</span> ke clusters mein
+                hausle badhaye. 💙
+
+                <span class="line-heart">♡ ♥ ♡</span>
+
+                CI/CD ki tarah aapki seekh chalti rahe,
+                <br>
+                Har naye challenge mein himmat milti rahe. ✨
+
+                <span class="line-heart">♡ ♥ ♡</span>
+
+                Automation se har mushkil aasaan banana sikhaya,
+                <br>
+                Failure ke baad bhi phir se deploy karna sikhaya. 🚀
+
+                <span class="line-heart">♡ ♥ ♡</span>
+
+                Monitoring se har problem ko pehchanna sikhaya,
+                <br>
+                Logs aur debugging ka asli matlab samjhaya. 💻
+
+                <span class="line-heart">♡ ♥ ♡</span>
+
+                Aapki guidance ek strong server ki tarah rahe,
+                <br>
+                Jo har mushkil mein hamesha available rahe. ❤️
+
+                <span class="line-heart">♡ ♥ ♡</span>
+
+                Skills toh humne bahut seekh li aapse,
+                <br>
+                Par seekhne ka jazba mila hai sirf aapse. 💖
+            </p>
+
+        </section>
+
+        <div class="divider">♥</div>
+
+        <section class="thank-you">
+
+            <h2>Thank You, Sir!</h2>
+
+            <p>
+                For every lesson, every bit of guidance,
+                and every moment of inspiration.
+                <br>
+                A teacher like you is truly a blessing! ❤️
+            </p>
+
+            <div style="font-size: 28px; margin-top: 18px;">
+                💗 💕 💖 💝 💗
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            MADE WITH <span>♥</span> LOVE & RESPECT
+        </footer>
+
+    </section>
+
+</main>
+
+<script>
+const heartContainer = document.getElementById("hearts");
+
+const symbols = ["❤️", "💕", "💗", "💖", "♡", "💝", "♥", "💘"];
+
+function createHeart() {
+    const heart = document.createElement("span");
+
+    heart.className = "heart";
+    heart.textContent = symbols[
+        Math.floor(Math.random() * symbols.length)
+    ];
+
+    heart.style.left = Math.random() * 100 + "%";
+    heart.style.fontSize = (14 + Math.random() * 22) + "px";
+    heart.style.animationDuration = (7 + Math.random() * 8) + "s";
+
+    heartContainer.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 16000);
+}
+
+setInterval(createHeart, 450);
+
+for (let i = 0; i < 15; i++) {
+    setTimeout(createHeart, i * 250);
+}
+</script>
+
+</body>
+</html>
